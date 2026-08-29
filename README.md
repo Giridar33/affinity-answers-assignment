@@ -139,10 +139,4 @@ extension) rather than a naive comma split. The `Founded` column sometimes
 contains extra text (e.g. `2013 (1888)` for a company with an earlier
 predecessor); the script sorts by the first 4-digit year it finds.
 
-## General Notes
 
-- No search term, database credentials, or CSV URL are hard-coded anywhere
-  — they're supplied at runtime via `input()` (Q1) or a command-line
-  argument (Q3).
-- Development history is kept as small, incremental commits (one per
-  question) rather than a single bulk commit — see `git log`.
